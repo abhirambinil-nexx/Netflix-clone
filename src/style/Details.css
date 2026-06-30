@@ -1,0 +1,89 @@
+.detail {
+  background-color: black;
+  color: white;
+  padding: 20px 150px;
+  padding-bottom:180px;
+}
+
+.detail-note {
+  display: block;
+  text-align: center;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.email {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 50px;
+}
+
+.email-input {
+  width: 550px;
+  padding: 16px;
+  background: transparent;
+  border: 1px solid #666;
+  border-radius: 5px;
+  color: white;
+  font-size: 1rem;
+}
+
+.email-btn {
+  width: 220px;
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 16px 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.about {
+  width: 100%;
+}
+
+.about-header {
+  margin-bottom: 30px;
+}
+
+.about-header a {
+  color: #b3b3b3;
+}
+
+.about-body {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 40px;
+}
+
+.about-body a {
+  color: #b3b3b3;
+  text-decoration: underline;
+  font-size: 0.9rem;
+}
+
+.about-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.about-lang {
+  width: 130px;
+  padding: 5px;
+  padding-left: 30px;
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+  border-radius: 5px;
+}
+.about-lang option {
+  color: black;
+}
+.about-footer p {
+  color: #b3b3b3;
+}

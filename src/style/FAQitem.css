@@ -1,0 +1,23 @@
+.faq-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2d2d2d;
+  padding: 5px 25px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.faq-item:hover {
+  background-color: #414141;
+}
+
+.faq-question {
+  font-size: 1.8rem;
+}
+
+.faq-icon {
+  font-size: 3rem;
+  font-weight: lighter;
+}

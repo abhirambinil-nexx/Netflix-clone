@@ -1,0 +1,19 @@
+.reasons {
+  padding: 50px 150px;
+  background-color: black;
+  color: rgb(203, 201, 201);
+
+}
+
+.reasons-title{
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.reasons-row {
+  
+  display: flex;
+  gap: 20px;
+  padding: 20px 0px;
+  flex:2;
+}

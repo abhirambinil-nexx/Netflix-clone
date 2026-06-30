@@ -1,0 +1,21 @@
+.trending {
+  background-color: black;
+  color: white;
+  padding: 50px 150px;
+}
+.trending-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+.movie-row {
+  display: flex;
+  gap: 10px;
+  overflow-x:scroll;
+  overflow-y: hidden;
+  
+}
+.movie-row::-webkit-scrollbar {
+  display: none;
+}

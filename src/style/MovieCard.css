@@ -1,0 +1,25 @@
+.movie-card {
+  position: relative;
+  transition: transform 0.3s ;
+  padding-left: 40px;
+}
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-image {
+  width: 11rem;
+  height: 15rem;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.movie-rank {
+  position: absolute;
+  left: 10px;
+  bottom: -15px;
+  font-size: 6rem;
+  font-weight: bolder;
+  color: black;
+  -webkit-text-stroke: 2px whitesmoke;
+}
